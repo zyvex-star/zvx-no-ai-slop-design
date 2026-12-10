@@ -1,0 +1,19 @@
+{
+  "name": "zvx-skills",
+  "owner": {
+    "name": "ZVX"
+  },
+  "metadata": {
+    "description": "Universal design and engineering skills by ZVX."
+  },
+  "plugins": [
+    {
+      "name": "no-ai-slop-design",
+      "source": {
+        "source": "directory",
+        "path": "."
+      },
+      "description": "A universal UI/UX and frontend design skill focused on avoiding generic AI-generated interfaces."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "no-ai-slop-design",
+  "version": "0.1.0",
+  "description": "A universal UI/UX and frontend design skill that helps AI agents avoid generic AI-generated interfaces, weak typography, poor mobile UX, and non-functional UI.",
+  "author": {
+    "name": "ZVX"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "typography",
+    "responsive",
+    "accessibility",
+    "frontend",
+    "anti-ai-slop"
+  ]
+}
